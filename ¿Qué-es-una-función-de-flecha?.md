@@ -2,27 +2,31 @@ Una función de flecha en JavaScript es una forma más concisa de escribir funci
 
 La sintaxis básica de una función de flecha es la siguiente:
 
-`(param1, param2, ...) => {
+```
+(param1, param2, ...) => {
   // cuerpo de la función
-}`
+}
+```
 
 Donde _param1_, _param2_, etc., son los parámetros de la función, y el cuerpo de la función se encuentra dentro de las llaves {}.
 
 Si la función sólo tiene un parámetro, incluso se puede omitir los paréntesis alrededor del parámetro:
-
-`param => {
+```
+param => {
   // cuerpo de la función
-}`
+}
+```
 
 Si la función sólo tiene una expresión como su cuerpo, se puede omitir las llaves y la palabra clave return:
 
 `param => expresión`
 
 Por ejemplo, una función que suma dos números usando una función de flecha se vería así:
-
-`const sumar = (a, b) => {
+```
+const sumar = (a, b) => {
   return a + b;
-}`
+}
+```
 
 O de forma más concisa:
 
