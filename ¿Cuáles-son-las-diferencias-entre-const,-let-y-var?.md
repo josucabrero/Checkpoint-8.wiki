@@ -7,12 +7,13 @@ En JavaScript, const, let y var son palabras clave utilizadas para declarar vari
 * Debido a estas características, var puede causar confusiones y errores, especialmente en aplicaciones grandes o complejas.
 
 Ejemplo:
-
-`var x = 10;
+```
+var x = 10;
 if (true) {
    var x = 20; // La variable x se sobrescribe, no se crea una nueva
 }
-console.log(x); // Salida: 20`
+console.log(x); // Salida: 20
+```
 
 **2. let:**
 * Las variables declaradas con let tienen un alcance de bloque (block scope), lo que significa que solo están disponibles dentro del bloque en el que son declaradas.
@@ -20,12 +21,13 @@ console.log(x); // Salida: 20`
 * Pueden ser reasignadas.
 
 Ejemplo:
-
-`let x = 10;
+```
+let x = 10;
 if (true) {
    let x = 20; // Se crea una nueva variable x con alcance dentro de este bloque
 }
-console.log(x); // Salida: 10`
+console.log(x); // Salida: 10
+```
 
 **3. const:**
 * Similar a let, las variables declaradas con const también tienen alcance de bloque.
@@ -33,15 +35,17 @@ console.log(x); // Salida: 10`
 * Sin embargo, para tipos de datos compuestos como objetos o matrices, el contenido interno puede ser modificado, aunque la variable en sí misma no puede ser reasignada.
 
 Ejemplo 1:
-
-`const x = 10;
-// x = 20; // Esto dará un error, ya que no se puede reasignar x`
+```
+const x = 10;
+// x = 20; // Esto dará un error, ya que no se puede reasignar x
+```
 
 Ejemplo 2:
-
-`const arr = [1, 2, 3];
+```
+const arr = [1, 2, 3];
 arr.push(4); // Esto es válido, ya que no estamos reasignando arr, solo modificando su contenido
-console.log(arr); // Salida: [1, 2, 3, 4]`
+console.log(arr); // Salida: [1, 2, 3, 4]
+```
 
 En general, se recomienda utilizar const siempre que sea posible para evitar errores causados por la reasignación accidental de variables. Se debe usar let cuando necesites reasignar valores, y se debe evitar el uso de var debido a sus implicaciones y problemas potenciales de alcance.
 
