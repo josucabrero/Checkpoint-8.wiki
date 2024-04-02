@@ -47,6 +47,16 @@ arr.push(4); // Esto es válido, ya que no estamos reasignando arr, solo modific
 console.log(arr); // Salida: [1, 2, 3, 4]
 ```
 
+**Beneficios y buenas prácticas:**
+
+* Constancia y seguridad: Usar const cuando sea posible puede mejorar la claridad y la seguridad del código. Cuando una variable se declara con const, se le asigna un valor que no puede ser cambiado posteriormente, lo que evita errores causados por la reasignación accidental.
+
+* Claridad de intención: Al utilizar let, estás indicando que la variable puede ser reasignada, lo que puede ser útil en casos donde necesitas modificar el valor de la variable.
+
+* Evitar problemas de alcance: El uso de let y const ayuda a evitar problemas de alcance que pueden surgir con var, ya que let y const tienen un alcance de bloque más estricto.
+
+* Mantenimiento del código: Al utilizar const para variables que no necesitan ser reasignadas y let para aquellas que sí, estás haciendo que tu código sea más fácil de entender y mantener para otros desarrolladores y para ti mismo en el futuro.
+
 En general, se recomienda utilizar const siempre que sea posible para evitar errores causados por la reasignación accidental de variables. Se debe usar let cuando necesites reasignar valores, y se debe evitar el uso de var debido a sus implicaciones y problemas potenciales de alcance.
 
 
