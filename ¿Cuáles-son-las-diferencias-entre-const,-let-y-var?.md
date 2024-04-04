@@ -1,6 +1,6 @@
 En JavaScript, const, let y var son palabras clave utilizadas para declarar variables, pero tienen diferencias importantes en cuanto a su alcance (scope) y su capacidad para ser reasignadas. Aquí tienes un resumen de las diferencias entre ellas:
 
-## 1. var:
+## var:
 * Variables declaradas con var tienen un alcance de función (function scope) o un alcance global si son declaradas fuera de cualquier función.
 * Las variables declaradas con var pueden ser redeclaradas y reasignadas dentro de su alcance.
 * No tienen un alcance de bloque (block scope). Esto significa que pueden ser accedidas fuera de los bloques en los que están definidas.
@@ -15,7 +15,7 @@ if (true) {
 console.log(x); // Salida: 20
 ```
 
-## 2. let:
+## let:
 * Las variables declaradas con let tienen un alcance de bloque (block scope), lo que significa que solo están disponibles dentro del bloque en el que son declaradas.
 * No pueden ser redeclaradas dentro del mismo ámbito.
 * Pueden ser reasignadas.
@@ -29,7 +29,7 @@ if (true) {
 console.log(x); // Salida: 10
 ```
 
-## 3. const:
+## const:
 * Similar a let, las variables declaradas con const también tienen alcance de bloque.
 * No pueden ser redeclaradas ni reasignadas una vez que se les asigna un valor.
 * Sin embargo, para tipos de datos compuestos como objetos o matrices, el contenido interno puede ser modificado, aunque la variable en sí misma no puede ser reasignada.
