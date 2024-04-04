@@ -42,7 +42,7 @@ Coche.descripcion(); // Salida: Un coche es un vehículo con ruedas que se utili
 ```
 ## Por qué se utiliza la POO en JavaScript:
 
-* **Abstracción: **Permite modelar problemas de manera más cercana a cómo pensamos en el mundo real, simplificando el diseño y la resolución de problemas.
+* **Abstracción:** Permite modelar problemas de manera más cercana a cómo pensamos en el mundo real, simplificando el diseño y la resolución de problemas.
 
 * **Reutilización de código:** La reutilización de clases y objetos permite ahorrar tiempo y esfuerzo al desarrollar aplicaciones, ya que se pueden usar las mismas clases en diferentes partes del código.
 
